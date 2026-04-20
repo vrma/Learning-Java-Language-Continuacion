@@ -4,6 +4,7 @@ import java.time.DayOfWeek;
 
 public class App {
     public static void main(String[] args) {
+
         /* Sentencia condicional switch case. 
         
         Esta sentencia es una alternativa al uso de una 
